@@ -1,0 +1,7 @@
+opencv-python>=4.5.0
+mediapipe>=0.8.9
+pyttsx3>=2.90
+
+# Note: MediaPipe requires Python 3.8 or higher
+# Use Python 3.11 for best compatibility
+# Run with: py -3.11 handGestureRecognitionmp.py
